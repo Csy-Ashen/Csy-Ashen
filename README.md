@@ -100,8 +100,6 @@ If I don't respond to you i'm probably afk or offtab , so whisper me .
 
 
 
-  <img width="771" height="537" alt="image" src="https://github.com/user-attachments/assets/ecc7f5fa-001f-436e-90f7-15f9b12a3127" />
-
 
 
 
