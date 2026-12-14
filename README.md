@@ -27,6 +27,20 @@ If I don't respond to you i'm probably afk or offtab , so whisper me .
 
 
 
+<img width="320" height="445" alt="default" src="https://github.com/user-attachments/assets/48573a0d-3b99-474c-8774-e9ee77dd9ba9" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
