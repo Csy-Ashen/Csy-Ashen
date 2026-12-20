@@ -37,9 +37,7 @@
 
 
 
-
-
-
+<img width="736" height="667" alt="cr_ deciqm" src="https://github.com/user-attachments/assets/00c2d582-0a23-4f83-9f8f-6a341b7bbf3d" />
 
 
 
