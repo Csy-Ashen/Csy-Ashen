@@ -1,19 +1,8 @@
 
 
 
-  A few info here ! :
 
-
-
-  If you're gonna be friends with me please don't be making drama and fake rumors .
-
-And don't be weird around me unless we are close and I match my weirdness with you !
-
-C + h freely ! , or interact without making it weird if we are just getting know eachother .
-
-Basic dni if you're homophobic , racist , sexist , I . c . e supporter .
-
-If I don't respond to you i'm probably afk or offtab , so whisper me .
+ᴘʀᴏᴍɪꜱᴇ ᴍᴇ ʏᴏᴜ'ʟʟ ᴀʟᴡᴀʏꜱ ʀᴇᴍᴇᴍʙᴇʀ: ʏᴏᴜ'ʀᴇ ʙʀᴀᴠᴇʀ ᴛʜᴀɴ ʏᴏᴜ ʙᴇʟɪᴇᴠᴇ, ᴀɴᴅ ꜱᴛʀᴏɴɢᴇʀ ᴛʜᴀɴ ʏᴏᴜ ꜱᴇᴇᴍ, ᴀɴᴅ ꜱᴍᴀʀᴛᴇʀ ᴛʜᴀɴ ʏᴏᴜ ᴛʜɪɴᴋ. ʙᴜᴛ ᴛʜᴇ ᴍᴏꜱᴛ ɪᴍᴘᴏʀᴛᴀɴᴛ ᴛʜɪɴɢ ɪꜱ, ᴇᴠᴇɴ ɪꜰ ᴡᴇ'ʀᴇ ᴀᴘᴀʀᴛ, ɪ'ʟʟ ᴀʟᴡᴀʏꜱ ʙᴇ ᴡɪᴛʜ ʏᴏᴜ
 
 
 
